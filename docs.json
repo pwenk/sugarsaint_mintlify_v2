@@ -1,0 +1,88 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "SugarSaint Course",
+  "colors": {
+    "primary": "#D4AF37",
+    "light": "#FFB84D",
+    "dark": "#C29F2F"
+  },
+  "favicon": "/favicon.svg",
+  "seo": {
+    "indexHiddenPages": false
+  },
+  "metadata": {
+    "robots": "noindex, nofollow"
+  },
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Course",
+        "groups": [
+          {
+            "group": "Overview",
+            "pages": [
+              "course/overview",
+              "course/course-summaries",
+              "course/deliverables",
+              "course/faq"
+            ]
+          },
+          {
+            "group": "Phase 1: Foundation",
+            "pages": [
+              "course/phase1/module1-take-stock",
+              "course/phase1/module2-pufa-problem",
+              "course/phase1/module3-sugar-truth"
+            ]
+          },
+          {
+            "group": "Phase 2: Experimentation",
+            "pages": [
+              "course/phase2/module4-reading-body",
+              "course/phase2/module5-pufa-elimination",
+              "course/phase2/module6-experiment-library",
+              "course/phase2/module7-thyroid-hormones"
+            ]
+          },
+          {
+            "group": "Phase 3: Refinement",
+            "pages": [
+              "course/phase3/module8-personal-protocol",
+              "course/phase3/module9-social-situations",
+              "course/phase3/module10-supplements",
+              "course/phase3/module11-meditative-practice",
+              "course/phase3/module12-long-term-maintenance",
+              "course/phase3/module13-anti-dogma"
+            ]
+          },
+          {
+            "group": "Bonus Resources",
+            "pages": [
+              "course/bonus/glp1-metabolic-truth",
+              "course/bonus/restaurant-pufa-detector",
+              "course/bonus/kitchen-pufa-audit",
+              "course/bonus/thyroid-glucose-connection",
+              "course/bonus/good-sugar-vs-bad-sugar",
+              "course/bonus/temperature-pulse-guide",
+              "course/bonus/pattern-recognition-guide",
+              "course/bonus/safe-foods-shopping",
+              "course/bonus/experiment-library",
+              "course/bonus/thyroid-support-foods",
+              "course/bonus/my-rules-adjustments",
+              "course/bonus/travel-prep-guide",
+              "course/bonus/social-scripts",
+              "course/bonus/supplement-cheat-sheet",
+              "course/bonus/mindset-shifts",
+              "course/bonus/life-happens-guide"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "logo": {
+    "light": "/logo/light-v3-5x1.png",
+    "dark": "/logo/dark-v3-5x1.png"
+  }
+}
